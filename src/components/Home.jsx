@@ -99,7 +99,7 @@ const Home = () => {
             id="note-title"
             className={titleInputClasses}
             type="text"
-            
+            autoComplete="off"
             placeholder="Note Title"
             value={title}
             onChange={(e) => setTitle(e.target.value)}

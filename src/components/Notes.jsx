@@ -86,6 +86,7 @@ const Notes = () => {
             id="note-search"
             className={searchInput}
             type="search"
+            autoComplete="off"
             placeholder="Search notes by title..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
