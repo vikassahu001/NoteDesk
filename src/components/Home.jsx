@@ -86,7 +86,7 @@ const Home = () => {
   const toolbarContainerClasses =
     "flex justify-between items-center px-4 py-2 border-b border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-700/50 relative";
   const textareaClasses =
-    "w-full bg-white dark:bg-gray-800 text-justify dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-600 focus:outline-none p-4 sm:p-6 resize-none min-h-[500px] sm:min-h-[300px] md:min-h-[300px] font-sans text-base leading-relaxed transition-colors duration-300 scrollbar-thin scrollbar-thumb-blue-500 scrollbar-track-gray-200 dark:scrollbar-track-gray-700 scrollbar-thumb-rounded";
+    "w-full bg-white dark:bg-gray-800 text-justify dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-600 focus:outline-none p-4 sm:p-6 resize-none min-h-[300px] sm:min-h-[300px] md:min-h-[300px] font-sans text-base leading-relaxed transition-colors duration-300 scrollbar-thin scrollbar-thumb-blue-500 scrollbar-track-gray-200 dark:scrollbar-track-gray-700 scrollbar-thumb-rounded";
   const saveButtonClasses =
     "mt-4 w-full sm:w-auto px-6 py-2 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg shadow-md transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50";
 
